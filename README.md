@@ -29,6 +29,7 @@
 
 - [WordUnscrambler.tips Wordle Solver](https://wordunscrambler.tips/wordle-solver/) - Wordle solver with letter position filtering and frequency analysis.
 - [NYT Wordle](https://www.nytimes.com/games/wordle/) - The original Wordle game by the New York Times.
+- [CrowdGuess Mind Meld](https://minigamedaily.com/mind-meld-game) - Free browser-based async 2-player word-association game: answer five rapid prompts and share a zero-login link to compare your Brain Sync %.
 
 ## Crossword Tools
 
