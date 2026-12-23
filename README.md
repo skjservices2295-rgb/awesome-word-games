@@ -29,6 +29,7 @@
 
 - [WordUnscrambler.tips Wordle Solver](https://wordunscrambler.tips/wordle-solver/) - Wordle solver with letter position filtering and frequency analysis.
 - [NYT Wordle](https://www.nytimes.com/games/wordle/) - The original Wordle game by the New York Times.
+- [WordJump](https://wordjump.fun/) - Free daily word ladder: change one letter at a time to climb from the start word to the target word. Unlimited practice, a word ladder solver and printable worksheets.
 
 ## Crossword Tools
 
