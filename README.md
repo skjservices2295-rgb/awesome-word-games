@@ -29,6 +29,7 @@
 
 - [WordUnscrambler.tips Wordle Solver](https://wordunscrambler.tips/wordle-solver/) - Wordle solver with letter position filtering and frequency analysis.
 - [NYT Wordle](https://www.nytimes.com/games/wordle/) - The original Wordle game by the New York Times.
+- [Spelling Bee Solver](https://spellingbeeanswerstoday.com/solver/) - Free Spelling Bee solver: enter the day's letters to find valid words, hints and pangrams.
 
 ## Crossword Tools
 
