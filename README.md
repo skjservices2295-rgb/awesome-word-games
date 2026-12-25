@@ -38,6 +38,7 @@
 
 - [WordUnscrambler.tips Anagram Solver](https://wordunscrambler.tips/anagram-solver/) - Find all anagrams with Scrabble and WWF scoring.
 - [Internet Anagram Server](https://wordsmith.org/anagram/) - Classic anagram generator.
+- [QuickAnagram](https://quickanagram.com/) - Free anagram solver with exact and wildcard matching, plus length and letter filters; no registration required.
 
 ## Dictionary & Reference
 
